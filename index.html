@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    var number = 456 ;
+        var sum = 0 ;
+        for (var i = 0; i < 3; i++) {
+            var lstnum = number % 10 ;
+            sum = sum + lstnum ;
+            number = Math.floor(number/10);
+            console.log(lstnum);
+        }
+        console.log(sum);
+
+        
+
+          //    sb sy pehly koi bhi teen digit ka number liya or ek or variable bana liya 
+        //  us variable me sum ka value 0 rakhi ab ek for loop chalay jo teen bar chaly ga 
+        //  for loop me ek variable lstnum banaya jb bhi koi value 10 se divide kry gy to us
+        //  k remainder ko lstnum me store krwa lia ab sum ki value me wo add kr den gy tu jo hamara
+        //  last number tha wo hamy pta chal gya ab number ki value ko update karny k liye usy 10 sy divide
+        //  kr k math.floor kr den gy jis sy us ka decimal part remove ho jaye ga agar 456 wali 
+        //  example le to 6 remove ho jaye ga aur 45 bacha ga ab loop chaly ga to 5 remove ho jaye
+        //  ga aur 4 bacha ga ab loop chaly ga to 4 remove ho jaye ga aur 0 bacha ga . or ye sb 
+        //  value loop k sath sath sum me add hon jaye gi 
+
+
+
+
+    </script>
+</body>
+</html>
